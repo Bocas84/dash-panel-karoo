@@ -23,7 +23,7 @@ Dash Panel se ofrece tal cual, sin garantía de ningún tipo. No dependas de sus
 
 ## Componentes de terceros
 
-Dash Panel incluye componentes de otros autores, que conservan su propio copyright y su licencia. Las restricciones anteriores no se aplican a ellos. Todos usan la [Apache License 2.0](LICENCIA-APACHE-2.0.txt):
+Dash Panel incluye componentes de otros autores, que conservan su propio copyright y su licencia. Las restricciones anteriores no se aplican a ellos. Todos usan la [Apache License 2.0](terceros/apache-2.0.txt):
 
 - karoo-ext, de Hammerhead (SRAM)
 - ZXing
