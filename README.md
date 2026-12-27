@@ -19,8 +19,8 @@ Los archivos `.json` los usan las apps para avisar de versiones nuevas: no hay q
 - **Dos estilos:** Personal y Digital, a elegir en cada página, en claro u oscuro.
 - **Más de 170 campos:** velocidad, pulso, potencia, cadencia, pendiente, ruta, subida, vueltas, cambio, temperatura y más.
 - **Gráficas:** arco, tira, historial o solo número, según el dato.
-- **Subida y ruta:** perfil coloreado por pendiente, con la potencia media y normalizada de la subida.
-- **Datos de otras extensiones** instaladas en el Karoo, como el viento de Headwind.
+- **Subida y ruta:** perfil coloreado por pendiente, con la potencia media y normalizada de la subida. Toca el perfil de la ruta para ver 2, 5, 10, 25, 50 u 80 km, o la ruta entera. El ascenso y la distancia que faltan caben juntos en una casilla.
+- **Datos de otras extensiones** instaladas en el Karoo, como el viento de Headwind o los botones de KSafe. Los gráficos de RouteGraph y Headwind solo funcionan en su propio campo: ponlo en la misma página del Karoo, junto al de Dash.
 
 ## Instalar
 
