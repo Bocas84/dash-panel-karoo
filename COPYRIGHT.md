@@ -31,6 +31,10 @@ Dash Panel incluye componentes de otros autores, que conservan su propio copyrig
 - AndroidX, de The Android Open Source Project
 - Timber, de Jake Wharton
 
+## Agradecimientos
+
+La estimación de calorías con el pulso sigue el método de [KSafe](https://github.com/lockevod/Karoo-KSafe), de EnderThor (Lockevod), publicado con licencia MIT.
+
 ## Marcas
 
 Karoo y Hammerhead son marcas de sus propietarios. Dash Panel es un proyecto personal sin relación con Hammerhead ni SRAM.
