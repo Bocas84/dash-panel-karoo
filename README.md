@@ -17,6 +17,7 @@ Los archivos `.json` los usan las apps para avisar de versiones nuevas: no hay q
 
 - **Páginas completas:** hasta 10, con hasta 10 datos cada una, de distintos tamaños y con tus colores.
 - **Dos estilos:** Personal y Digital, a elegir en cada página, en claro u oscuro.
+- **Tres tamaños de números:** Normal, Grande y Máximo.
 - **Más de 170 campos:** velocidad, pulso, potencia, cadencia, pendiente, ruta, subida, vueltas, cambio, temperatura y más.
 - **Gráficas:** arco, tira, fondo, historial o solo número, según el dato.
 - **Subida y ruta:** perfil coloreado por pendiente, con la potencia media y normalizada de la subida. Toca el perfil de la ruta para ver 2, 5, 10, 25, 50 u 80 km, o la ruta entera. El ascenso y la distancia que faltan caben juntos en una casilla.
